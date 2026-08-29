@@ -1,4 +1,4 @@
-module regfile_test;
+module regfile_tb;
     logic clock;
     
     initial begin
@@ -93,7 +93,7 @@ module regfile_test;
         $finish; 
     end
 
-endmodule : regfile_test
+endmodule : regfile_tb
 
 
     
