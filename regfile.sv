@@ -1,4 +1,4 @@
-`default_nettype none
+//`default_nettype none
 
 module regfile 
     (input logic [4:0] rs1_addr, rs2_addr, rd_addr, 
